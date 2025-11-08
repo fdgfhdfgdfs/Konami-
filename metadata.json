@@ -1,0 +1,5 @@
+{
+  "name": "Konami ID Login Replica",
+  "description": "A functional replica of the Konami ID login page. It captures the entered ID/email and sends it to a specified Telegram account.",
+  "requestFramePermissions": []
+}
